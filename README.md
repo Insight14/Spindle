@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Spindle: a living desktop music visualizer for macOS" width="100%">
+  <img src="assets/banner.png" alt="Spindle: a living desktop music visualizer for macOS" width="100%">
 </p>
 
 # Spindle
